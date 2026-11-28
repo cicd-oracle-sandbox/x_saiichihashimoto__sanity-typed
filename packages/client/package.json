@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@sanity-typed/client",
+  "version": "0.0.0-development",
+  "description": "Typed Sanity Client Results, all inferred, no client changes!",
+  "keywords": [
+    "sanity",
+    "sanity-io",
+    "types",
+    "typescript",
+    "cms",
+    "headless",
+    "realtime",
+    "content",
+    "client",
+    "fetch",
+    "api"
+  ],
+  "homepage": "https://github.com/saiichihashimoto/sanity-typed/tree/main/packages/client",
+  "bugs": "https://github.com/saiichihashimoto/sanity-typed/issues",
+  "repository": "github:saiichihashimoto/sanity-typed",
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/saiichihashimoto"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "npm run build -- --no-dts"
+  },
+  "dependencies": {
+    "@sanity-typed/groq": "0.0.0-development",
+    "@sanity-typed/types": "0.0.0-development",
+    "type-fest": "4.3.1"
+  },
+  "devDependencies": {
+    "@jest/globals": "29.7.0",
+    "@sanity-typed/test-utils": "0.0.0-development",
+    "@sanity-typed/tsconfig": "0.0.0-development",
+    "@sanity/client": "6.4.11",
+    "typescript": "5.2.2"
+  },
+  "peerDependencies": {
+    "@sanity/client": "^6.1.7",
+    "typescript": "^5.0.4"
+  }
+}

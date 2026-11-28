@@ -1,0 +1,20 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["tsup.config.ts"],
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "**",
+        "!.turbo/**",
+        "!dist/**",
+        "!node_modules/**",
+        "!src/**/*.test.*"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "dev": {
+      "persistent": true
+    }
+  }
+}

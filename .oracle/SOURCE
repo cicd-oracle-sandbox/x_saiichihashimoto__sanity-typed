@@ -1,0 +1,4 @@
+upstream: https://github.com/saiichihashimoto/sanity-typed
+commit: caf8f7df4f7f1c205ce7f834e95c8f3ed5992561
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).

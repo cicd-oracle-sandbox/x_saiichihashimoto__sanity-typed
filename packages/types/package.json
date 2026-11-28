@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@sanity-typed/types",
+  "version": "0.0.0-development",
+  "description": "Typed Sanity Documents, all inferred, no config changes!",
+  "keywords": [
+    "sanity",
+    "sanity-io",
+    "types",
+    "typescript",
+    "cms",
+    "headless",
+    "realtime",
+    "content"
+  ],
+  "homepage": "https://github.com/saiichihashimoto/sanity-typed/tree/main/packages/types",
+  "bugs": "https://github.com/saiichihashimoto/sanity-typed/issues",
+  "repository": "github:saiichihashimoto/sanity-typed",
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/saiichihashimoto"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "npm run build -- --no-dts"
+  },
+  "dependencies": {
+    "type-fest": "4.3.1"
+  },
+  "devDependencies": {
+    "@jest/globals": "29.7.0",
+    "@portabletext/types": "2.0.6",
+    "@sanity-typed/test-utils": "0.0.0-development",
+    "@sanity-typed/tsconfig": "0.0.0-development",
+    "sanity": "3.16.4",
+    "typescript": "5.2.2"
+  },
+  "peerDependencies": {
+    "@portabletext/types": "^2.0.2",
+    "sanity": "^3.12.0",
+    "typescript": "^5.0.4"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@sanity-typed/groq",
+  "version": "0.0.0-development",
+  "description": "Typed GROQ Results, all inferred, no query changes!",
+  "keywords": [
+    "sanity",
+    "sanity-io",
+    "types",
+    "typescript",
+    "cms",
+    "headless",
+    "realtime",
+    "content",
+    "groq",
+    "tagged",
+    "template",
+    "literal",
+    "string"
+  ],
+  "homepage": "https://github.com/saiichihashimoto/sanity-typed/tree/main/packages/groq",
+  "bugs": "https://github.com/saiichihashimoto/sanity-typed/issues",
+  "repository": "github:saiichihashimoto/sanity-typed",
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/saiichihashimoto"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "npm run build -- --no-dts"
+  },
+  "dependencies": {
+    "@sanity-typed/types": "0.0.0-development",
+    "type-fest": "4.3.1"
+  },
+  "devDependencies": {
+    "@jest/globals": "29.7.0",
+    "@portabletext/types": "2.0.6",
+    "@sanity-typed/test-utils": "0.0.0-development",
+    "@sanity-typed/tsconfig": "0.0.0-development",
+    "@sanity/client": "6.4.11",
+    "@types/geojson": "7946.0.10",
+    "groq-js": "1.3.0",
+    "typescript": "5.2.2"
+  },
+  "peerDependencies": {
+    "@portabletext/types": "^2.0.2",
+    "@sanity/client": "^6.1.7",
+    "@types/geojson": "^7946.0.10",
+    "typescript": "^5.0.4"
+  }
+}
